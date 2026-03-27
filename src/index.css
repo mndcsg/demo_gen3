@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Gotham, Montserrat, Arial, sans-serif;
+  background: #f8f7f4;
+  color: #4a3220;
+}
+
+.font-display {
+  font-family: Gotham, Montserrat, Arial, sans-serif;
+}
